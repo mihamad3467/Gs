@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-agent-z-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Pairing-Code AI Bot (Baileys + Gemini + AGENT Z)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "express": "^4.21.1",
+    "pino": "^9.5.0"
+  }
+}

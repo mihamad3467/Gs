@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: whatsapp-agent-z-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALLOWED_NUMBERS
+        sync: false
+      - key: SYSTEM_PROMPT
+        value: "أنت مساعد ذكي اسمك AGENT Z تتحدث بلهجة سعودية ودودة وواضحة ومختصرة، وتساعد المستخدم في سوالفه ومهامه اليومية."
