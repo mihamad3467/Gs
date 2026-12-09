@@ -86,10 +86,10 @@ async function askGemini(jid, userText) {
   history.push({ role: "user", parts: [{ text: userText }] });
   const trimmed = history.slice(-20);
 
-  let result = await callGeminiModel("gemini-2.5-flash", trimmed);
+  let result = await callGeminiModel("gemini-3.8-flash", trimmed);
   if (!result.ok) {
-    addLog(`gemini-2.5-flash failed (${result.status}), trying gemini-2.0-flash`);
-    result = await callGeminiModel("gemini-2.0-flash", trimmed);
+    addLog(`gemini-3.8-flash failed (${result.status}), trying gemini-2.0-flash`);
+    result = await callGeminiModel("gemini-2.5-flash", trimmed);
   }
   if (!result.ok) {
     const errMsg = result.data?.error?.message || `HTTP ${result.status}`;
